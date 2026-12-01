@@ -17,3 +17,7 @@ Povezave
 - Uporabnik-Igra
 - Igra-Primerjava
 - Film-Primerjava
+
+ER diangram:
+
+<img width="1383" height="868" alt="Diagram1" src="https://github.com/user-attachments/assets/3d5db9f1-f91c-4452-a60d-26712705bd5d" />
